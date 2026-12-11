@@ -2797,6 +2797,1139 @@ window.VOCAB_DATA = [
     "bpmf": "ㄍㄨˇ ㄨˋ",
     "repeat": "",
     "icon": "🌾"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "42",
+    "en": "classify",
+    "zh": "分類",
+    "bpmf": "ㄈㄣ ㄌㄟˋ",
+    "repeat": "",
+    "icon": "🗂️"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "43",
+    "en": "group",
+    "zh": "群組、分組",
+    "bpmf": "ㄑㄩㄣˊ ㄗㄨˇ、ㄈㄣ ㄗㄨˇ",
+    "repeat": "",
+    "icon": "👥"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "44",
+    "en": "drink",
+    "zh": "喝、飲料",
+    "bpmf": "ㄏㄜ、ㄧㄣˇ ㄌㄧㄠˋ",
+    "repeat": "*",
+    "icon": "🥤"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "45",
+    "en": "chopstick",
+    "zh": "筷子",
+    "bpmf": "ㄎㄨㄞˋ ㄗ˙",
+    "repeat": "",
+    "icon": "🥢"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "46",
+    "en": "easy",
+    "zh": "容易的",
+    "bpmf": "ㄖㄨㄥˊ ㄧˋ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "👌"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "47",
+    "en": "infer",
+    "zh": "推論",
+    "bpmf": "ㄊㄨㄟ ㄌㄨㄣˋ",
+    "repeat": "",
+    "icon": "🧠"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "48",
+    "en": "sound",
+    "zh": "聲音",
+    "bpmf": "ㄕㄥ ㄧㄣ",
+    "repeat": "",
+    "icon": "🔊"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "49",
+    "en": "strange",
+    "zh": "奇怪的",
+    "bpmf": "ㄑㄧˊ ㄍㄨㄞˋ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🤔"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "50",
+    "en": "squeeze",
+    "zh": "擠壓",
+    "bpmf": "ㄐㄧˇ ㄧㄚ",
+    "repeat": "",
+    "icon": "✊"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "51",
+    "en": "tight",
+    "zh": "緊的",
+    "bpmf": "ㄐㄧㄣˇ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🤏"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "52",
+    "en": "before",
+    "zh": "在……之前",
+    "bpmf": "ㄗㄞˋ……ㄓ ㄑㄧㄢˊ",
+    "repeat": "",
+    "icon": "⏮️"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "53",
+    "en": "after",
+    "zh": "在……之後",
+    "bpmf": "ㄗㄞˋ……ㄓ ㄏㄡˋ",
+    "repeat": "",
+    "icon": "⏭️"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "54",
+    "en": "middle",
+    "zh": "中間",
+    "bpmf": "ㄓㄨㄥ ㄐㄧㄢ",
+    "repeat": "",
+    "icon": "↔️"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "55",
+    "en": "weird",
+    "zh": "古怪的",
+    "bpmf": "ㄍㄨˇ ㄍㄨㄞˋ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "😵‍💫"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "56",
+    "en": "out",
+    "zh": "在外面、出去",
+    "bpmf": "ㄗㄞˋ ㄨㄞˋ ㄇㄧㄢˋ、ㄔㄨ ㄑㄩˋ",
+    "repeat": "",
+    "icon": "↗️"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "57",
+    "en": "in",
+    "zh": "在裡面",
+    "bpmf": "ㄗㄞˋ ㄌㄧˇ ㄇㄧㄢˋ",
+    "repeat": "*",
+    "icon": "📥"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "58",
+    "en": "octopus",
+    "zh": "章魚",
+    "bpmf": "ㄓㄤ ㄩˊ",
+    "repeat": "",
+    "icon": "🐙"
+  },
+  {
+    "lesson": "Lesson 6",
+    "no": "59",
+    "en": "ostrich",
+    "zh": "鴕鳥",
+    "bpmf": "ㄊㄨㄛˊ ㄋㄧㄠˇ",
+    "repeat": "",
+    "icon": "🐦"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "1",
+    "en": "father",
+    "zh": "父親、爸爸",
+    "bpmf": "ㄈㄨˋ ㄑㄧㄣ、ㄅㄚˋ ㄅㄚ˙",
+    "repeat": "",
+    "icon": "👨"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "2",
+    "en": "dad",
+    "zh": "爸爸",
+    "bpmf": "ㄅㄚˋ ㄅㄚ˙",
+    "repeat": "",
+    "icon": "👨"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "3",
+    "en": "mother",
+    "zh": "母親、媽媽",
+    "bpmf": "ㄇㄨˇ ㄑㄧㄣ、ㄇㄚ ㄇㄚ˙",
+    "repeat": "",
+    "icon": "👩"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "4",
+    "en": "mom",
+    "zh": "媽媽",
+    "bpmf": "ㄇㄚ ㄇㄚ˙",
+    "repeat": "",
+    "icon": "👩"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "5",
+    "en": "brother",
+    "zh": "兄弟、哥哥、弟弟",
+    "bpmf": "ㄒㄩㄥ ㄉㄧˋ、ㄍㄜ ㄍㄜ˙、ㄉㄧˋ ㄉㄧ˙",
+    "repeat": "",
+    "icon": "👦"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "6",
+    "en": "sister",
+    "zh": "姊妹、姊姊、妹妹",
+    "bpmf": "ㄗˇ ㄇㄟˋ、ㄐㄧㄝˇ ㄐㄧㄝ˙、ㄇㄟˋ ㄇㄟ˙",
+    "repeat": "",
+    "icon": "👧"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "7",
+    "en": "living room",
+    "zh": "客廳",
+    "bpmf": "ㄎㄜˋ ㄊㄧㄥ",
+    "repeat": "",
+    "icon": "🛋️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "8",
+    "en": "kitchen",
+    "zh": "廚房",
+    "bpmf": "ㄔㄨˊ ㄈㄤˊ",
+    "repeat": "",
+    "icon": "🍳"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "9",
+    "en": "bathroom",
+    "zh": "浴室、廁所",
+    "bpmf": "ㄩˋ ㄕˋ、ㄘㄜˋ ㄙㄨㄛˇ",
+    "repeat": "",
+    "icon": "🚿"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "10",
+    "en": "bedroom",
+    "zh": "臥室、房間",
+    "bpmf": "ㄨㄛˋ ㄕˋ、ㄈㄤˊ ㄐㄧㄢ",
+    "repeat": "",
+    "icon": "🛏️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "11",
+    "en": "room",
+    "zh": "房間",
+    "bpmf": "ㄈㄤˊ ㄐㄧㄢ",
+    "repeat": "",
+    "icon": "🚪"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "12",
+    "en": "family",
+    "zh": "家庭、家人",
+    "bpmf": "ㄐㄧㄚ ㄊㄧㄥˊ、ㄐㄧㄚ ㄖㄣˊ",
+    "repeat": "",
+    "icon": "👨‍👩‍👧‍👦"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "13",
+    "en": "bath",
+    "zh": "洗澡、浴缸",
+    "bpmf": "ㄒㄧˇ ㄗㄠˇ、ㄩˋ ㄍㄤ",
+    "repeat": "",
+    "icon": "🛁"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "14",
+    "en": "bed",
+    "zh": "床",
+    "bpmf": "ㄔㄨㄤˊ",
+    "repeat": "",
+    "icon": "🛏️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "15",
+    "en": "living",
+    "zh": "生活、活著的",
+    "bpmf": "ㄕㄥ ㄏㄨㄛˊ、ㄏㄨㄛˊ ㄓㄜ˙ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🌱"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "16",
+    "en": "couch",
+    "zh": "沙發",
+    "bpmf": "ㄕㄚ ㄈㄚ",
+    "repeat": "",
+    "icon": "🛋️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "17",
+    "en": "television",
+    "zh": "電視",
+    "bpmf": "ㄉㄧㄢˋ ㄕˋ",
+    "repeat": "",
+    "icon": "📺"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "18",
+    "en": "vision",
+    "zh": "視力、視覺",
+    "bpmf": "ㄕˋ ㄌㄧˋ、ㄕˋ ㄐㄩㄝˊ",
+    "repeat": "",
+    "icon": "👁️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "19",
+    "en": "brush",
+    "zh": "刷、刷子",
+    "bpmf": "ㄕㄨㄚ、ㄕㄨㄚ ㄗ˙",
+    "repeat": "",
+    "icon": "🪥"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "20",
+    "en": "teeth",
+    "zh": "牙齒",
+    "bpmf": "ㄧㄚˊ ㄔˇ",
+    "repeat": "",
+    "icon": "🦷"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "21",
+    "en": "category",
+    "zh": "類別",
+    "bpmf": "ㄌㄟˋ ㄅㄧㄝˊ",
+    "repeat": "",
+    "icon": "🗂️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "22",
+    "en": "sleep / sleeping / sleepy",
+    "zh": "睡覺／正在睡覺／想睡的",
+    "bpmf": "ㄕㄨㄟˋ ㄐㄧㄠˋ／ㄓㄥˋ ㄗㄞˋ ㄕㄨㄟˋ ㄐㄧㄠˋ／ㄒㄧㄤˇ ㄕㄨㄟˋ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "😴"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "23",
+    "en": "watch",
+    "zh": "觀看、手錶",
+    "bpmf": "ㄍㄨㄢ ㄎㄢˋ、ㄕㄡˇ ㄅㄧㄠˇ",
+    "repeat": "",
+    "icon": "⌚"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "24",
+    "en": "movie",
+    "zh": "電影",
+    "bpmf": "ㄉㄧㄢˋ ㄧㄥˇ",
+    "repeat": "",
+    "icon": "🎬"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "25",
+    "en": "love",
+    "zh": "愛、喜愛",
+    "bpmf": "ㄞˋ、ㄒㄧˇ ㄞˋ",
+    "repeat": "",
+    "icon": "❤️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "26",
+    "en": "member",
+    "zh": "成員、會員",
+    "bpmf": "ㄔㄥˊ ㄩㄢˊ、ㄏㄨㄟˋ ㄩㄢˊ",
+    "repeat": "",
+    "icon": "🪪"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "27",
+    "en": "a little / a little bit",
+    "zh": "一點、一些",
+    "bpmf": "ㄧˋ ㄉㄧㄢˇ、ㄧˋ ㄒㄧㄝ",
+    "repeat": "",
+    "icon": "🤏"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "28",
+    "en": "young",
+    "zh": "年輕的、幼小的",
+    "bpmf": "ㄋㄧㄢˊ ㄑㄧㄥ ㄉㄜ˙、ㄧㄡˋ ㄒㄧㄠˇ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🧒"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "29",
+    "en": "shower",
+    "zh": "淋浴、洗澡",
+    "bpmf": "ㄌㄧㄣˊ ㄩˋ、ㄒㄧˇ ㄗㄠˇ",
+    "repeat": "",
+    "icon": "🚿"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "30",
+    "en": "body",
+    "zh": "身體",
+    "bpmf": "ㄕㄣ ㄊㄧˇ",
+    "repeat": "",
+    "icon": "🧍"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "31",
+    "en": "hair",
+    "zh": "頭髮",
+    "bpmf": "ㄊㄡˊ ㄈㄚˇ",
+    "repeat": "",
+    "icon": "💇"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "32",
+    "en": "cook",
+    "zh": "烹煮、廚師",
+    "bpmf": "ㄆㄥ ㄓㄨˇ、ㄔㄨˊ ㄕ",
+    "repeat": "",
+    "icon": "👨‍🍳"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "33",
+    "en": "food",
+    "zh": "食物",
+    "bpmf": "ㄕˊ ㄨˋ",
+    "repeat": "*",
+    "icon": "🍽️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "34",
+    "en": "cut",
+    "zh": "切、割",
+    "bpmf": "ㄑㄧㄝ、ㄍㄜ",
+    "repeat": "",
+    "icon": "✂️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "35",
+    "en": "wash",
+    "zh": "洗",
+    "bpmf": "ㄒㄧˇ",
+    "repeat": "",
+    "icon": "🧼"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "36",
+    "en": "usually",
+    "zh": "通常",
+    "bpmf": "ㄊㄨㄥ ㄔㄤˊ",
+    "repeat": "",
+    "icon": "🔁"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "37",
+    "en": "dangerous",
+    "zh": "危險的",
+    "bpmf": "ㄨㄟˊ ㄒㄧㄢˇ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "⚠️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "38",
+    "en": "burn",
+    "zh": "燃燒、燙傷",
+    "bpmf": "ㄖㄢˊ ㄕㄠ、ㄊㄤˋ ㄕㄤ",
+    "repeat": "",
+    "icon": "🔥"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "39",
+    "en": "idea",
+    "zh": "想法、主意",
+    "bpmf": "ㄒㄧㄤˇ ㄈㄚˇ、ㄓㄨˇ ㄧˋ",
+    "repeat": "",
+    "icon": "💡"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "40",
+    "en": "nap",
+    "zh": "小睡、午睡",
+    "bpmf": "ㄒㄧㄠˇ ㄕㄨㄟˋ、ㄨˇ ㄕㄨㄟˋ",
+    "repeat": "",
+    "icon": "💤"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "41",
+    "en": "generalization",
+    "zh": "通則、概括",
+    "bpmf": "ㄊㄨㄥ ㄗㄜˊ、ㄍㄞˋ ㄎㄨㄛˋ",
+    "repeat": "",
+    "icon": "📚"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "42",
+    "en": "knife",
+    "zh": "刀子",
+    "bpmf": "ㄉㄠ ㄗ˙",
+    "repeat": "",
+    "icon": "🔪"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "43",
+    "en": "refrigerator",
+    "zh": "冰箱",
+    "bpmf": "ㄅㄧㄥ ㄒㄧㄤ",
+    "repeat": "",
+    "icon": "🧊"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "44",
+    "en": "stove",
+    "zh": "爐子、爐灶",
+    "bpmf": "ㄌㄨˊ ㄗ˙、ㄌㄨˊ ㄗㄠˋ",
+    "repeat": "",
+    "icon": "♨️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "45",
+    "en": "cartoon",
+    "zh": "卡通",
+    "bpmf": "ㄎㄚˇ ㄊㄨㄥ",
+    "repeat": "",
+    "icon": "📺"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "46",
+    "en": "short",
+    "zh": "短的、矮的",
+    "bpmf": "ㄉㄨㄢˇ ㄉㄜ˙、ㄞˇ ㄉㄜ˙",
+    "repeat": "*",
+    "icon": "↕️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "47",
+    "en": "quilt",
+    "zh": "棉被",
+    "bpmf": "ㄇㄧㄢˊ ㄅㄟˋ",
+    "repeat": "",
+    "icon": "🛌"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "48",
+    "en": "warm",
+    "zh": "溫暖的",
+    "bpmf": "ㄨㄣ ㄋㄨㄢˇ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "☀️"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "49",
+    "en": "hop",
+    "zh": "單腳跳、跳躍",
+    "bpmf": "ㄉㄢ ㄐㄧㄠˇ ㄊㄧㄠˋ、ㄊㄧㄠˋ ㄩㄝˋ",
+    "repeat": "",
+    "icon": "🐇"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "50",
+    "en": "panda",
+    "zh": "貓熊",
+    "bpmf": "ㄇㄠ ㄒㄩㄥˊ",
+    "repeat": "",
+    "icon": "🐼"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "51",
+    "en": "quiet",
+    "zh": "安靜的",
+    "bpmf": "ㄢ ㄐㄧㄥˋ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🤫"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "52",
+    "en": "quiz",
+    "zh": "小考、測驗",
+    "bpmf": "ㄒㄧㄠˇ ㄎㄠˇ、ㄘㄜˋ ㄧㄢˋ",
+    "repeat": "",
+    "icon": "📝"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "53",
+    "en": "queen",
+    "zh": "女王",
+    "bpmf": "ㄋㄩˇ ㄨㄤˊ",
+    "repeat": "",
+    "icon": "👸"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "54",
+    "en": "rat",
+    "zh": "老鼠",
+    "bpmf": "ㄌㄠˇ ㄕㄨˇ",
+    "repeat": "",
+    "icon": "🐀"
+  },
+  {
+    "lesson": "Lesson 7",
+    "no": "55",
+    "en": "rain",
+    "zh": "雨、下雨",
+    "bpmf": "ㄩˇ、ㄒㄧㄚˋ ㄩˇ",
+    "repeat": "",
+    "icon": "🌧️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "1",
+    "en": "cow / cows",
+    "zh": "牛／牛群",
+    "bpmf": "ㄋㄧㄡˊ／ㄋㄧㄡˊ ㄑㄩㄣˊ",
+    "repeat": "*",
+    "icon": "🐄"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "2",
+    "en": "sheep / sheep",
+    "zh": "綿羊／綿羊群",
+    "bpmf": "ㄇㄧㄢˊ ㄧㄤˊ／ㄇㄧㄢˊ ㄧㄤˊ ㄑㄩㄣˊ",
+    "repeat": "",
+    "icon": "🐑"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "3",
+    "en": "horse / horses",
+    "zh": "馬／馬群",
+    "bpmf": "ㄇㄚˇ／ㄇㄚˇ ㄑㄩㄣˊ",
+    "repeat": "*",
+    "icon": "🐴"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "4",
+    "en": "chicken / chickens",
+    "zh": "雞／雞群",
+    "bpmf": "ㄐㄧ／ㄐㄧ ㄑㄩㄣˊ",
+    "repeat": "",
+    "icon": "🐔"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "5",
+    "en": "pig / pigs",
+    "zh": "豬／豬群",
+    "bpmf": "ㄓㄨ／ㄓㄨ ㄑㄩㄣˊ",
+    "repeat": "",
+    "icon": "🐷"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "6",
+    "en": "duck / ducks",
+    "zh": "鴨子／鴨群",
+    "bpmf": "ㄧㄚ ㄗ˙／ㄧㄚ ㄑㄩㄣˊ",
+    "repeat": "",
+    "icon": "🦆"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "7",
+    "en": "cat / cats",
+    "zh": "貓／貓群",
+    "bpmf": "ㄇㄠ／ㄇㄠ ㄑㄩㄣˊ",
+    "repeat": "",
+    "icon": "🐈"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "8",
+    "en": "dog / dogs",
+    "zh": "狗／狗群",
+    "bpmf": "ㄍㄡˇ／ㄍㄡˇ ㄑㄩㄣˊ",
+    "repeat": "*",
+    "icon": "🐕"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "9",
+    "en": "smallest",
+    "zh": "最小的",
+    "bpmf": "ㄗㄨㄟˋ ㄒㄧㄠˇ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🔹"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "10",
+    "en": "biggest",
+    "zh": "最大的",
+    "bpmf": "ㄗㄨㄟˋ ㄉㄚˋ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🔷"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "11",
+    "en": "medium",
+    "zh": "中等的",
+    "bpmf": "ㄓㄨㄥ ㄉㄥˇ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "◼️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "12",
+    "en": "group",
+    "zh": "群組、分組",
+    "bpmf": "ㄑㄩㄣˊ ㄗㄨˇ、ㄈㄣ ㄗㄨˇ",
+    "repeat": "*",
+    "icon": "👥"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "13",
+    "en": "way to go",
+    "zh": "做得好、加油",
+    "bpmf": "ㄗㄨㄛˋ ㄉㄜ˙ ㄏㄠˇ、ㄐㄧㄚ ㄧㄡˊ",
+    "repeat": "",
+    "icon": "👏"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "14",
+    "en": "pink",
+    "zh": "粉紅色",
+    "bpmf": "ㄈㄣˇ ㄏㄨㄥˊ ㄙㄜˋ",
+    "repeat": "*",
+    "icon": "🩷"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "15",
+    "en": "brown",
+    "zh": "棕色、咖啡色",
+    "bpmf": "ㄗㄨㄥ ㄙㄜˋ、ㄎㄚ ㄈㄟ ㄙㄜˋ",
+    "repeat": "",
+    "icon": "🟤"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "16",
+    "en": "plant",
+    "zh": "植物、種植",
+    "bpmf": "ㄓˊ ㄨˋ、ㄓㄨㄥˋ ㄓˊ",
+    "repeat": "*",
+    "icon": "🌱"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "17",
+    "en": "eat",
+    "zh": "吃",
+    "bpmf": "ㄔ",
+    "repeat": "*",
+    "icon": "🍽️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "18",
+    "en": "animal",
+    "zh": "動物",
+    "bpmf": "ㄉㄨㄥˋ ㄨˋ",
+    "repeat": "",
+    "icon": "🐾"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "19",
+    "en": "spot",
+    "zh": "斑點、地點",
+    "bpmf": "ㄅㄢ ㄉㄧㄢˇ、ㄉㄧˋ ㄉㄧㄢˇ",
+    "repeat": "*",
+    "icon": "🔴"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "20",
+    "en": "our",
+    "zh": "我們的",
+    "bpmf": "ㄨㄛˇ ㄇㄣ˙ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "👨‍👩‍👧‍👦"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "21",
+    "en": "them",
+    "zh": "他們、她們、它們",
+    "bpmf": "ㄊㄚ ㄇㄣ˙",
+    "repeat": "",
+    "icon": "👥"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "22",
+    "en": "they",
+    "zh": "他們、她們、它們",
+    "bpmf": "ㄊㄚ ㄇㄣ˙",
+    "repeat": "",
+    "icon": "👥"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "23",
+    "en": "sort",
+    "zh": "分類、整理",
+    "bpmf": "ㄈㄣ ㄌㄟˋ、ㄓㄥˇ ㄌㄧˇ",
+    "repeat": "*",
+    "icon": "🗂️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "24",
+    "en": "inherit",
+    "zh": "遺傳、繼承",
+    "bpmf": "ㄧˊ ㄔㄨㄢˊ、ㄐㄧˋ ㄔㄥˊ",
+    "repeat": "",
+    "icon": "🧬"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "25",
+    "en": "baby",
+    "zh": "嬰兒、幼獸",
+    "bpmf": "ㄧㄥ ㄦˊ、ㄧㄡˋ ㄕㄡˋ",
+    "repeat": "",
+    "icon": "👶"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "26",
+    "en": "parent",
+    "zh": "父母、親代",
+    "bpmf": "ㄈㄨˋ ㄇㄨˇ、ㄑㄧㄣ ㄉㄞˋ",
+    "repeat": "",
+    "icon": "👨‍👩‍👧"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "27",
+    "en": "wide",
+    "zh": "寬的",
+    "bpmf": "ㄎㄨㄢ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "↔️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "28",
+    "en": "horn",
+    "zh": "角",
+    "bpmf": "ㄐㄧㄠˇ",
+    "repeat": "",
+    "icon": "📯"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "29",
+    "en": "calf",
+    "zh": "小牛",
+    "bpmf": "ㄒㄧㄠˇ ㄋㄧㄡˊ",
+    "repeat": "",
+    "icon": "🐄"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "30",
+    "en": "lamb",
+    "zh": "小羊",
+    "bpmf": "ㄒㄧㄠˇ ㄧㄤˊ",
+    "repeat": "",
+    "icon": "🐑"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "31",
+    "en": "puppy",
+    "zh": "小狗",
+    "bpmf": "ㄒㄧㄠˇ ㄍㄡˇ",
+    "repeat": "",
+    "icon": "🐶"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "32",
+    "en": "kitty",
+    "zh": "小貓",
+    "bpmf": "ㄒㄧㄠˇ ㄇㄠ",
+    "repeat": "",
+    "icon": "🐱"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "33",
+    "en": "long",
+    "zh": "長的",
+    "bpmf": "ㄔㄤˊ ㄉㄜ˙",
+    "repeat": "*",
+    "icon": "📏"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "34",
+    "en": "ear",
+    "zh": "耳朵",
+    "bpmf": "ㄦˇ ㄉㄨㄛ˙",
+    "repeat": "",
+    "icon": "👂"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "35",
+    "en": "leg",
+    "zh": "腿",
+    "bpmf": "ㄊㄨㄟˇ",
+    "repeat": "",
+    "icon": "🦵"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "36",
+    "en": "tail",
+    "zh": "尾巴",
+    "bpmf": "ㄨㄟˇ ㄅㄚ˙",
+    "repeat": "",
+    "icon": "🐕"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "37",
+    "en": "foal",
+    "zh": "小馬",
+    "bpmf": "ㄒㄧㄠˇ ㄇㄚˇ",
+    "repeat": "",
+    "icon": "🐴"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "38",
+    "en": "stand",
+    "zh": "站立",
+    "bpmf": "ㄓㄢˋ ㄌㄧˋ",
+    "repeat": "",
+    "icon": "🧍"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "39",
+    "en": "size",
+    "zh": "尺寸、大小",
+    "bpmf": "ㄔˇ ㄘㄨㄣˋ、ㄉㄚˋ ㄒㄧㄠˇ",
+    "repeat": "",
+    "icon": "📐"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "40",
+    "en": "ride",
+    "zh": "騎、乘坐",
+    "bpmf": "ㄑㄧˊ、ㄔㄥˊ ㄗㄨㄛˋ",
+    "repeat": "",
+    "icon": "🚲"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "41",
+    "en": "night",
+    "zh": "夜晚",
+    "bpmf": "ㄧㄝˋ ㄨㄢˇ",
+    "repeat": "",
+    "icon": "🌙"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "42",
+    "en": "turtle",
+    "zh": "烏龜",
+    "bpmf": "ㄨ ㄍㄨㄟ",
+    "repeat": "",
+    "icon": "🐢"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "43",
+    "en": "slow",
+    "zh": "緩慢的",
+    "bpmf": "ㄏㄨㄢˇ ㄇㄢˋ ㄉㄜ˙",
+    "repeat": "",
+    "icon": "🐌"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "44",
+    "en": "climb",
+    "zh": "爬、攀爬",
+    "bpmf": "ㄆㄚˊ、ㄆㄢ ㄆㄚˊ",
+    "repeat": "",
+    "icon": "🧗"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "45",
+    "en": "up",
+    "zh": "向上、上面",
+    "bpmf": "ㄒㄧㄤˋ ㄕㄤˋ、ㄕㄤˋ ㄇㄧㄢˋ",
+    "repeat": "",
+    "icon": "⬆️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "46",
+    "en": "snail",
+    "zh": "蝸牛",
+    "bpmf": "ㄍㄨㄚ ㄋㄧㄡˊ",
+    "repeat": "",
+    "icon": "🐌"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "47",
+    "en": "sun",
+    "zh": "太陽",
+    "bpmf": "ㄊㄞˋ ㄧㄤˊ",
+    "repeat": "",
+    "icon": "☀️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "48",
+    "en": "snake",
+    "zh": "蛇",
+    "bpmf": "ㄕㄜˊ",
+    "repeat": "",
+    "icon": "🐍"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "49",
+    "en": "tiger",
+    "zh": "老虎",
+    "bpmf": "ㄌㄠˇ ㄏㄨˇ",
+    "repeat": "",
+    "icon": "🐯"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "50",
+    "en": "uncle",
+    "zh": "叔叔、舅舅、伯伯",
+    "bpmf": "ㄕㄨˊ ㄕㄨ˙、ㄐㄧㄡˋ ㄐㄧㄡ˙、ㄅㄛˊ ㄅㄛ˙",
+    "repeat": "",
+    "icon": "👨"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "51",
+    "en": "umbrella",
+    "zh": "雨傘",
+    "bpmf": "ㄩˇ ㄙㄢˇ",
+    "repeat": "",
+    "icon": "☂️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "52",
+    "en": "under",
+    "zh": "在……下面",
+    "bpmf": "ㄗㄞˋ……ㄒㄧㄚˋ ㄇㄧㄢˋ",
+    "repeat": "",
+    "icon": "⬇️"
+  },
+  {
+    "lesson": "Lesson 8",
+    "no": "53",
+    "en": "table",
+    "zh": "桌子",
+    "bpmf": "ㄓㄨㄛ ㄗ˙",
+    "repeat": "",
+    "icon": "🪑"
   }
 ];
-
