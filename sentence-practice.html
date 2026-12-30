@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第 1～7 課｜英文句型練習</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef5ff;color:#17223b;font:1rem system-ui,sans-serif}main{max-width:830px;margin:auto;padding:18px}h1{font-size:1.65rem}h2{font-size:1.25rem}a{color:#1248a4}button,input,select{font:inherit}button,select{min-height:44px;border:1px solid #7a98c7;border-radius:10px;padding:8px 12px;background:#fff;color:#163761}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #155eef;outline-offset:2px}nav,.tools,.words{display:flex;flex-wrap:wrap;gap:8px;align-items:center}article{background:#fff;border-radius:16px;border:1px solid #bacde9;margin:12px 0;padding:14px}h3{margin:0 0 10px;font-size:1.16rem}.words{margin:10px 0}.words input{width:clamp(66px,17vw,100px);min-height:48px;border:2px solid #6584af;border-radius:8px;padding:5px}.feedback{margin:8px 0 0;color:#164477}.hint{margin:8px 0}small{color:#405577}
+</style>
+<main><a href="./index.html">← 回單字點讀</a><h1>第 1～7 課｜英文句型練習</h1>
+<nav><a href="#answer">一、看問句寫回答</a><a href="#listen">二、聽聲音寫問句</a></nav>
+<section id="answer"><h2>一、看問句寫回答</h2><p>一輪列出全部 10 題，順序隨機。先選一個提示詞，再每格填一個英文單字。姓名題不限名字，請填一個單字的名字。</p><button type="button" id="shuffle-answer">重新洗牌</button><div id="answer-list"></div></section>
+<section id="listen"><h2>二、聽聲音寫問句</h2><p>一輪 10 題，順序隨機。按播放鈕聽問句，每格填一個英文單字；下方的回答可以當提示。</p><button type="button" id="shuffle-listen">重新洗牌</button><p id="audio-status" role="status"></p><div id="listen-list"></div></section>
+<small>練習內容只在目前頁面，不會上傳。</small>
+</main>
+<script>
+'use strict';
+const bank=[
+ ["What's your name?","My name is",["Sam"],true],
+ ["What do you have?","I have",["pen","pencil","ruler","eraser","book","notebook","crayon","marker"]],
+ ["What color is it?","It is",["yellow","red","blue","green","orange","pink","purple","white","black"]],
+ ["What shape is it?","It is",["circle","square","rectangle","oval","star","triangle"]],
+ ["What do you like?","I like",["noodles","fruit","rice","water"]],
+ ["How about you?","I like",["juice","hamburgers","vegetables","pizza"]],
+ ["Who is he?","He is my",["father","brother"]],
+ ["Who is she?","She is my",["sister","mother"]],
+ ["Where is he?","He is in the",["living room","bathroom"]],
+ ["Where is she?","She is in the",["bedroom","kitchen"]]
+];
+const $=id=>document.getElementById(id);
+function el(tag,txt,parent){const e=document.createElement(tag);if(txt)e.textContent=txt;if(parent)parent.append(e);return e}
+function btn(txt,parent,fn){const e=el('button',txt,parent);e.type='button';e.onclick=fn;return e}
+function shuffle(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function answerFor(row,word){const article=row[1]==='I have'||row[0]==='What shape is it?'?(/^[aeiou]/i.test(word)?'an ':'a '):'';return row[1]+' '+article+word+'.'}
+const clean=s=>s.trim().toLowerCase().replaceAll('’',"'").replace(/[.?!]+$/,'');
+let playback=0;
+function speak(q){
+ const status=$('audio-status');
+ if(!('speechSynthesis' in window)){status.textContent='這個瀏覽器無法朗讀，請用 Safari 或 Chrome 開啟網站。';return}
+ const id=++playback;const synth=window.speechSynthesis;synth.cancel();
+ const u=new SpeechSynthesisUtterance(q);u.lang='en-US';u.rate=.75;u.voice=synth.getVoices().find(v=>v.lang.toLowerCase()==='en-us')||null;
+ status.textContent='準備播放…';u.onstart=()=>{if(id===playback)status.textContent='正在播放問句…'};u.onend=()=>{if(id===playback)status.textContent='播放完成'};u.onerror=()=>{if(id===playback)status.textContent='無法播放，請再試一次或確認裝置的英文語音設定。'};synth.speak(u);
+}
+function render(mode){
+ const listening=mode==='listen',list=$(mode+'-list');list.replaceChildren();
+ shuffle(bank).forEach((row,i)=>{
+  const [q,,choices,freeName]=row, card=el('article','',list);
+  el('h3',(i+1)+'. '+(listening?'聽問句':q),card);
+  let expected=listening?q:answerFor(row,choices[0]), select, hint;
+  if(listening)btn('🔊 播放問句',card,()=>speak(q));
+  else if(freeName)el('p','提示：可填自己的英文名字。',card);
+  else {const label=el('label','提示詞：',card);select=el('select','',label);choices.forEach(w=>el('option',w,select));}
+  const boxes=el('div','',card);boxes.className='words';
+  if(listening){hint=el('p','參考回答：'+answerFor(row,choices[Math.floor(Math.random()*choices.length)]),card);hint.className='hint';}
+  const tools=el('div','',card);tools.className='tools';
+  const msg=el('p','',card);msg.className='feedback';msg.setAttribute('aria-live','polite');
+  function fields(){
+   boxes.replaceChildren();msg.textContent='';
+   expected.split(' ').forEach((_,k)=>{
+    const input=el('input','',boxes);input.type='text';input.lang='en';input.autocomplete='off';input.autocapitalize='off';input.spellcheck=false;input.placeholder=String(k+1);input.setAttribute('aria-label','第 '+(i+1)+' 題，第 '+(k+1)+' 個單字');
+    input.addEventListener('keydown',e=>{if(e.isComposing)return;if(e.key==='Enter'||(e.key===' '&&input.value.trim())){e.preventDefault();if(input.nextElementSibling)input.nextElementSibling.focus();else check();}});
+   });
+  }
+  function check(){
+   const got=Array.from(boxes.children,e=>clean(e.value));
+   if(got.some(w=>!w)){msg.textContent='還有空格沒填喔。';return}
+   const target=expected.split(' ').map(clean);
+   const ok=got.every((w,k)=>!listening&&freeName&&k===3?/^[a-z]+(?:[-'][a-z]+)*$/i.test(w):w===target[k]);
+   msg.textContent=ok?'答對了！':'再試一次，注意單字的順序和拼法。';
+  }
+  btn('檢查',tools,check);btn('看範例',tools,()=>{msg.textContent=(listening?'問句：':'範例：')+expected});
+  if(select)select.onchange=()=>{const next=answerFor(row,select.value);if(next.split(' ').length!==expected.split(' ').length){expected=next;fields()}else{expected=next;msg.textContent=''}};
+  fields();
+ });
+}
+for(const mode of ['answer','listen']){
+ $('shuffle-'+mode).onclick=()=>{if(document.querySelector('#'+mode+'-list input')&&Array.from(document.querySelectorAll('#'+mode+'-list input')).some(e=>e.value.trim())&&!confirm('重新洗牌會清除這一區的作答。要繼續嗎？'))return;render(mode)};
+ render(mode);
+}
+</script></html>
