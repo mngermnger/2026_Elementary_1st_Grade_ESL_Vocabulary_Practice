@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第 1～7 課｜英文句型練習</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#eef5ff;color:#17223b;font:1rem system-ui,sans-serif}main{max-width:830px;margin:auto;padding:18px}h1{font-size:1.65rem}h2{font-size:1.25rem}a{color:#1248a4}button,input,select{font:inherit}button,select{min-height:44px;border:1px solid #7a98c7;border-radius:10px;padding:8px 12px;background:#fff;color:#163761}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #155eef;outline-offset:2px}nav,.tools,.words{display:flex;flex-wrap:wrap;gap:8px;align-items:center}article{background:#fff;border-radius:16px;border:1px solid #bacde9;margin:12px 0;padding:14px}h3{margin:0 0 10px;font-size:1.16rem}.words{margin:10px 0}.words input{width:clamp(66px,17vw,100px);min-height:48px;border:2px solid #6584af;border-radius:8px;padding:5px}.feedback{margin:8px 0 0;color:#164477}.hint{margin:8px 0}small{color:#405577}
-.picture{display:inline-grid;place-items:center;width:76px;height:68px;border:1px solid #bacde9;border-radius:14px;background:#f5f9ff;font-size:2.3rem;line-height:1;margin:0 0 6px}.picture svg{width:51px;height:51px}.zhuyin{display:block;font-size:.72rem;font-weight:500;line-height:1.5;margin-top:2px;color:inherit;opacity:.88}.words input[aria-invalid="true"]{border-color:#c01824;background:#fff1f2;box-shadow:0 0 0 1px #c01824}.reply{font-size:1.16rem;font-weight:650}nav button[aria-pressed="true"]{background:#155eef;color:#fff}[hidden]{display:none!important}</style>
+.picture{display:inline-grid;place-items:center;width:76px;height:68px;border:1px solid #bacde9;border-radius:14px;background:#f5f9ff;font-size:2.3rem;line-height:1;margin:0 0 6px}.picture svg{width:51px;height:51px}.zhuyin{display:block;font-size:.72rem;font-weight:500;line-height:1.5;margin-top:2px;color:inherit;opacity:.88}.words input[aria-invalid="true"]{border-color:#c01824;background:#fff1f2;box-shadow:0 0 0 1px #c01824}.reply{font-size:1.16rem;font-weight:650}nav button[aria-pressed="true"]{background:#155eef;color:#fff}[hidden]{display:none!important}.solution{margin:9px 0 0;padding:10px 12px;border-left:4px solid #155eef;background:#eef5ff;border-radius:6px;overflow-wrap:anywhere}.solution-text{display:block;margin-top:4px;font-size:1.15rem;font-weight:650}</style>
 <main><a href="./index.html">← 回單字點讀</a><h1>第 1～7 課｜英文句型練習</h1>
 <nav><button type="button" data-mode="answer" aria-controls="answer" aria-pressed="true">一、看問句寫回答</button><button type="button" data-mode="listen" aria-controls="listen" aria-pressed="false">二、聽聲音寫問句</button></nav>
 <section id="answer"><h2>一、看問句寫回答</h2><p>看圖作答，每格填一個英文單字。</p><p>姓名題可填自己的英文名字。</p><button type="button" id="shuffle-answer">重新洗牌</button><div id="answer-list"></div></section>
@@ -12,6 +12,7 @@
 <script>
 'use strict';
 const readings={"← 回單字點讀":"ㄏㄨㄟˊ ㄉㄢ ㄗˋ ㄉㄧㄢˇ ㄉㄨˊ","第 1～7 課｜英文句型練習":"ㄉㄧˋ ㄧ ㄉㄠˋ ㄑㄧ ㄎㄜˋ ｜ ㄧㄥ ㄨㄣˊ ㄐㄩˋ ㄒㄧㄥˊ ㄌㄧㄢˋ ㄒㄧˊ","一、看問句寫回答":"ㄧ、ㄎㄢˋ ㄨㄣˋ ㄐㄩˋ ㄒㄧㄝˇ ㄏㄨㄟˊ ㄉㄚˊ","二、聽聲音寫問句":"ㄦˋ、ㄊㄧㄥ ㄕㄥ ㄧㄣ ㄒㄧㄝˇ ㄨㄣˋ ㄐㄩˋ","重新洗牌":"ㄔㄨㄥˊ ㄒㄧㄣ ㄒㄧˇ ㄆㄞˊ","看圖作答，每格填一個英文單字。":"ㄎㄢˋ ㄊㄨˊ ㄗㄨㄛˋ ㄉㄚˊ，ㄇㄟˇ ㄍㄜˊ ㄊㄧㄢˊ ㄧˊ ˙ㄍㄜ ㄧㄥ ㄨㄣˊ ㄉㄢ ㄗˋ。","姓名題可填自己的英文名字。":"ㄒㄧㄥˋ ㄇㄧㄥˊ ㄊㄧˊ ㄎㄜˇ ㄊㄧㄢˊ ㄗˋ ㄐㄧˇ ˙ㄉㄜ ㄧㄥ ㄨㄣˊ ㄇㄧㄥˊ ˙ㄗ。","聽完問句，再把問句寫下來。":"ㄊㄧㄥ ㄨㄢˊ ㄨㄣˋ ㄐㄩˋ，ㄗㄞˋ ㄅㄚˇ ㄨㄣˋ ㄐㄩˋ ㄒㄧㄝˇ ㄒㄧㄚˋ ㄌㄞˊ。","圖片和回答可以當提示。":"ㄊㄨˊ ㄆㄧㄢˋ ㄏㄜˊ ㄏㄨㄟˊ ㄉㄚˊ ㄎㄜˇ ㄧˇ ㄉㄤ ㄊㄧˊ ㄕˋ。","練習內容不會上傳。":"ㄌㄧㄢˋ ㄒㄧˊ ㄋㄟˋ ㄖㄨㄥˊ ㄅㄨˊ ㄏㄨㄟˋ ㄕㄤˋ ㄔㄨㄢˊ。","聽問句":"ㄊㄧㄥ ㄨㄣˋ ㄐㄩˋ","🔊 播放問句":"ㄅㄛ ㄈㄤˋ ㄨㄣˋ ㄐㄩˋ","🔊 聽圖案發音":"ㄊㄧㄥ ㄊㄨˊ ㄢˋ ㄈㄚ ㄧㄣ","檢查":"ㄐㄧㄢˇ ㄔㄚˊ","這個瀏覽器無法朗讀，請試試 Safari 或 Chrome。":"ㄓㄜˋ ˙ㄍㄜ ㄌㄧㄡˊ ㄌㄢˇ ㄑㄧˋ ㄨˊ ㄈㄚˇ ㄌㄤˇ ㄉㄨˊ，ㄑㄧㄥˇ ㄕˋ ˙ㄕ。","準備播放…":"ㄓㄨㄣˇ ㄅㄟˋ ㄅㄛ ㄈㄤˋ","正在播放…":"ㄓㄥˋ ㄗㄞˋ ㄅㄛ ㄈㄤˋ","播放完成":"ㄅㄛ ㄈㄤˋ ㄨㄢˊ ㄔㄥˊ","播放失敗，請再試一次。":"ㄅㄛ ㄈㄤˋ ㄕ ㄅㄞˋ，ㄑㄧㄥˇ ㄗㄞˋ ㄕˋ ㄧˊ ㄘˋ。","答對了！":"ㄉㄚˊ ㄉㄨㄟˋ ˙ㄌㄜ！","還有空格沒填喔。":"ㄏㄞˊ ㄧㄡˇ ㄎㄨㄥˋ ㄍㄜˊ ㄇㄟˊ ㄊㄧㄢˊ ˙ㄛ。","看看紅框，再試一次。":"ㄎㄢˋ ˙ㄎㄢ ㄏㄨㄥˊ ㄎㄨㄤ，ㄗㄞˋ ㄕˋ ㄧˊ ㄘˋ。","重新洗牌會清除這一區的作答。要繼續嗎？":"ㄔㄨㄥˊ ㄒㄧㄣ ㄒㄧˇ ㄆㄞˊ ㄏㄨㄟˋ ㄑㄧㄥ ㄔㄨˊ ㄓㄜˋ ㄧˋ ㄑㄩ ˙ㄉㄜ ㄗㄨㄛˋ ㄉㄚˊ。ㄧㄠˋ ㄐㄧˋ ㄒㄩˋ ˙ㄇㄚ？"};
+Object.assign(readings,{"真的不會？看答案":"ㄓㄣ ˙ㄉㄜ ㄅㄨˊ ㄏㄨㄟˋ？ㄎㄢˋ ㄉㄚˊ ㄢˋ","收起答案":"ㄕㄡ ㄑㄧˇ ㄉㄚˊ ㄢˋ","正確問句":"ㄓㄥˋ ㄑㄩㄝˋ ㄨㄣˋ ㄐㄩˋ","正確回答":"ㄓㄥˋ ㄑㄩㄝˋ ㄏㄨㄟˊ ㄉㄚˊ","回答範例":"ㄏㄨㄟˊ ㄉㄚˊ ㄈㄢˋ ㄌㄧˋ"});
 const confirmation='重新洗牌會清除這一區的作答。要繼續嗎？';
 function zh(node,label,key=label){node.textContent=label;if(readings[key]){const phonetics=document.createElement('span');phonetics.className='zhuyin';phonetics.textContent=readings[key];node.append(phonetics)}return node}
 document.querySelectorAll('main a, nav button, h1, h2, section > p, section > button, main > small').forEach(node=>zh(node,node.textContent));
@@ -85,6 +86,18 @@ function render(mode){
    zh(msg,matches.every(Boolean)?'答對了！':got.some(w=>!w)?'還有空格沒填喔。':'看看紅框，再試一次。');
   }
   btn('檢查',tools,check);
+  const reveal=btn('真的不會？看答案',tools,()=>{
+   solution.hidden=!solution.hidden;
+   reveal.setAttribute('aria-expanded',String(!solution.hidden));
+   zh(reveal,solution.hidden?'真的不會？看答案':'收起答案');
+  });
+  const solution=el('div','',card);
+  solution.className='solution';solution.id=mode+'-solution-'+i;solution.hidden=true;
+  el('span',listening?'正確問句':freeName?'回答範例':'正確回答',solution);
+  const solutionText=el('strong',expected,solution);
+  solutionText.className='solution-text';solutionText.lang='en';
+  reveal.setAttribute('aria-controls',solution.id);
+  reveal.setAttribute('aria-expanded','false');
   fields();
  });
 }
