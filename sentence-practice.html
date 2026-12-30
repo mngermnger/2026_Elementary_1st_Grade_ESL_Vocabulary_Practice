@@ -6,7 +6,7 @@
 <main><a href="./index.html">← 回單字點讀</a><h1>第 1～7 課｜英文句型練習</h1>
 <nav><a href="#answer">一、看問句寫回答</a><a href="#listen">二、聽聲音寫問句</a></nav>
 <section id="answer"><h2>一、看問句寫回答</h2><p>一輪列出全部 10 題，順序隨機。看圖案作答，每格填一個英文單字。姓名題不限名字，請填一個單字的名字。</p><button type="button" id="shuffle-answer">重新洗牌</button><div id="answer-list"></div></section>
-<section id="listen"><h2>二、聽聲音寫問句</h2><p>一輪 10 題，順序隨機。按播放鈕聽問句，每格填一個英文單字；下方的回答可以當提示。</p><button type="button" id="shuffle-listen">重新洗牌</button><p id="audio-status" role="status"></p><div id="listen-list"></div></section>
+<section id="listen"><h2>二、聽聲音寫問句</h2><p>一輪 10 題，順序隨機。按播放鈕聽問句，每格填一個英文單字；可以看看旁邊的圖片提示。</p><button type="button" id="shuffle-listen">重新洗牌</button><p id="audio-status" role="status"></p><div id="listen-list"></div></section>
 <small>練習內容只在目前頁面，不會上傳。</small>
 </main>
 <script>
@@ -41,12 +41,11 @@ function shuffle(items){const a=items.slice();for(let i=a.length-1;i>0;i--){cons
 function answerFor(row,word){const article=row[1]==='I have'||row[0]==='What shape is it?'?(/^[aeiou]/i.test(word)?'an ':'a '):'';return row[1]+' '+article+word+'.'}
 const clean=s=>s.trim().toLowerCase().replaceAll('’',"'").replace(/[.?!]+$/,'');
 let playback=0;
-function speak(q){
- const status=$('audio-status');
+function speak(q,status,label){
  if(!('speechSynthesis' in window)){status.textContent='這個瀏覽器無法朗讀，請用 Safari 或 Chrome 開啟網站。';return}
  const id=++playback;const synth=window.speechSynthesis;synth.cancel();
  const u=new SpeechSynthesisUtterance(q);u.lang='en-US';u.rate=.75;u.voice=synth.getVoices().find(v=>v.lang.toLowerCase()==='en-us')||null;
- status.textContent='準備播放…';u.onstart=()=>{if(id===playback)status.textContent='正在播放問句…'};u.onend=()=>{if(id===playback)status.textContent='播放完成'};u.onerror=()=>{if(id===playback)status.textContent='無法播放，請再試一次或確認裝置的英文語音設定。'};synth.speak(u);
+ status.textContent='準備播放…';u.onstart=()=>{if(id===playback)status.textContent='正在播放'+label+'…'};u.onend=()=>{if(id===playback)status.textContent='播放完成'};u.onerror=()=>{if(id===playback)status.textContent='無法播放，請再試一次或確認裝置的英文語音設定。'};synth.speak(u);
 }
 function render(mode){
  const listening=mode==='listen',list=$(mode+'-list');list.replaceChildren();
@@ -55,10 +54,15 @@ function render(mode){
   el('h3',(i+1)+'. '+(listening?'聽問句':q),card);
   const word=choices[Math.floor(Math.random()*choices.length)];
   const expected=listening?q:answerFor(row,word);
-  if(listening)btn('🔊 播放問句',card,()=>speak(q));
-  else picture(word,card);
+  const clues=el('div','',card);clues.className='tools';
+  if(listening){btn('🔊 播放問句',clues,()=>speak(q,$('audio-status'),'問句'));picture(word,clues);}
+  else {
+   picture(word,clues);
+   const soundStatus=el('p','',card);soundStatus.setAttribute('role','status');
+   const cue=freeName?'name':word;
+   btn('🔊 聽圖案發音',clues,()=>speak(cue,soundStatus,'圖案發音'));
+  }
   const boxes=el('div','',card);boxes.className='words';
-  if(listening){const hint=el('p','參考回答：'+answerFor(row,word),card);hint.className='hint';}
   const tools=el('div','',card);tools.className='tools';
   const msg=el('p','',card);msg.className='feedback';msg.setAttribute('aria-live','polite');
   function fields(){
