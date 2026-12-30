@@ -2,10 +2,10 @@
 <html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第 1～7 課｜英文句型練習</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#eef5ff;color:#17223b;font:1rem system-ui,sans-serif}main{max-width:830px;margin:auto;padding:18px}h1{font-size:1.65rem}h2{font-size:1.25rem}a{color:#1248a4}button,input,select{font:inherit}button,select{min-height:44px;border:1px solid #7a98c7;border-radius:10px;padding:8px 12px;background:#fff;color:#163761}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #155eef;outline-offset:2px}nav,.tools,.words{display:flex;flex-wrap:wrap;gap:8px;align-items:center}article{background:#fff;border-radius:16px;border:1px solid #bacde9;margin:12px 0;padding:14px}h3{margin:0 0 10px;font-size:1.16rem}.words{margin:10px 0}.words input{width:clamp(66px,17vw,100px);min-height:48px;border:2px solid #6584af;border-radius:8px;padding:5px}.feedback{margin:8px 0 0;color:#164477}.hint{margin:8px 0}small{color:#405577}
-</style>
+.picture{display:inline-grid;place-items:center;width:76px;height:68px;border:1px solid #bacde9;border-radius:14px;background:#f5f9ff;font-size:2.3rem;line-height:1;margin:0 0 6px}.picture svg{width:51px;height:51px}</style>
 <main><a href="./index.html">← 回單字點讀</a><h1>第 1～7 課｜英文句型練習</h1>
 <nav><a href="#answer">一、看問句寫回答</a><a href="#listen">二、聽聲音寫問句</a></nav>
-<section id="answer"><h2>一、看問句寫回答</h2><p>一輪列出全部 10 題，順序隨機。先選一個提示詞，再每格填一個英文單字。姓名題不限名字，請填一個單字的名字。</p><button type="button" id="shuffle-answer">重新洗牌</button><div id="answer-list"></div></section>
+<section id="answer"><h2>一、看問句寫回答</h2><p>一輪列出全部 10 題，順序隨機。看圖案作答，每格填一個英文單字。姓名題不限名字，請填一個單字的名字。</p><button type="button" id="shuffle-answer">重新洗牌</button><div id="answer-list"></div></section>
 <section id="listen"><h2>二、聽聲音寫問句</h2><p>一輪 10 題，順序隨機。按播放鈕聽問句，每格填一個英文單字；下方的回答可以當提示。</p><button type="button" id="shuffle-listen">重新洗牌</button><p id="audio-status" role="status"></p><div id="listen-list"></div></section>
 <small>練習內容只在目前頁面，不會上傳。</small>
 </main>
@@ -23,6 +23,17 @@ const bank=[
  ["Where is he?","He is in the",["living room","bathroom"]],
  ["Where is she?","She is in the",["bedroom","kitchen"]]
 ];
+const icons={Sam:'🏷️',pen:'🖊️',pencil:'✏️',ruler:'📏',eraser:'🧽',book:'📕',notebook:'📓',crayon:'🖍️',marker:'🖊️',noodles:'🍜',fruit:'🍎🍇',rice:'🍚',water:'💧',juice:'🧃',hamburgers:'🍔',vegetables:'🥦🥕',pizza:'🍕',father:'👨',brother:'👦',sister:'👧',mother:'👩','living room':'🛋️',bathroom:'🛁',bedroom:'🛏️',kitchen:'🍳'};
+const colors={yellow:'#ffdb28',red:'#e53935',blue:'#2267df',green:'#23954a',orange:'#ff8f13',pink:'#fa8eb6',purple:'#8549bb',white:'#fff',black:'#151515'};
+const shapes={circle:'<circle cx="32" cy="32" r="22"/>',square:'<rect x="11" y="11" width="42" height="42"/>',rectangle:'<rect x="6" y="16" width="52" height="32"/>',oval:'<ellipse cx="32" cy="32" rx="26" ry="17"/>',star:'<polygon points="32,4 40,23 61,25 45,39 50,60 32,49 14,60 19,39 3,25 24,23"/>',triangle:'<polygon points="32,7 58,55 6,55"/>'};
+function picture(word,card){
+ const p=el('div',icons[word]||'',card);p.className='picture';p.setAttribute('role','img');p.setAttribute('aria-label',word==='Sam'?'姓名牌':word);
+ if(colors[word]||shapes[word])p.innerHTML='<svg viewBox="0 0 64 64" aria-hidden="true" fill="'+(colors[word]||'#69b5ed')+'" stroke="#21395f" stroke-width="2">'+(shapes[word]||'<rect x="9" y="9" width="46" height="46" rx="8"/>')+'</svg>';
+ if(word==='pen'||word==='marker'||word==='eraser'){
+ const drawings={pen:'<path d="M14 47 46 15l6 6-32 32-9 2z" fill="#2365bd"/><path d="m43 18 7 7m0-12 5 5-9 9" fill="none"/>',marker:'<path d="M12 43 41 14l12 12-29 29z" fill="#ee8555"/><path d="m36 19 12 12m-36 12-4 9 7 7 9-4" fill="#2c3445"/>',eraser:'<path d="M10 37 32 15q3-3 6 0l16 16q3 3 0 6L38 53H26L10 44q-4-3 0-7z" fill="#f79fb5"/><path d="m22 26 24 19" fill="none"/>'};
+ p.innerHTML='<svg viewBox="0 0 64 64" aria-hidden="true" stroke="#21395f" stroke-linejoin="round" stroke-width="2">'+drawings[word]+'</svg>';
+ }
+}
 const $=id=>document.getElementById(id);
 function el(tag,txt,parent){const e=document.createElement(tag);if(txt)e.textContent=txt;if(parent)parent.append(e);return e}
 function btn(txt,parent,fn){const e=el('button',txt,parent);e.type='button';e.onclick=fn;return e}
@@ -42,12 +53,12 @@ function render(mode){
  shuffle(bank).forEach((row,i)=>{
   const [q,,choices,freeName]=row, card=el('article','',list);
   el('h3',(i+1)+'. '+(listening?'聽問句':q),card);
-  let expected=listening?q:answerFor(row,choices[0]), select, hint;
+  const word=choices[Math.floor(Math.random()*choices.length)];
+  const expected=listening?q:answerFor(row,word);
   if(listening)btn('🔊 播放問句',card,()=>speak(q));
-  else if(freeName)el('p','提示：可填自己的英文名字。',card);
-  else {const label=el('label','提示詞：',card);select=el('select','',label);choices.forEach(w=>el('option',w,select));}
+  else picture(word,card);
   const boxes=el('div','',card);boxes.className='words';
-  if(listening){hint=el('p','參考回答：'+answerFor(row,choices[Math.floor(Math.random()*choices.length)]),card);hint.className='hint';}
+  if(listening){const hint=el('p','參考回答：'+answerFor(row,word),card);hint.className='hint';}
   const tools=el('div','',card);tools.className='tools';
   const msg=el('p','',card);msg.className='feedback';msg.setAttribute('aria-live','polite');
   function fields(){
@@ -64,8 +75,7 @@ function render(mode){
    const ok=got.every((w,k)=>!listening&&freeName&&k===3?/^[a-z]+(?:[-'][a-z]+)*$/i.test(w):w===target[k]);
    msg.textContent=ok?'答對了！':'再試一次，注意單字的順序和拼法。';
   }
-  btn('檢查',tools,check);btn('看範例',tools,()=>{msg.textContent=(listening?'問句：':'範例：')+expected});
-  if(select)select.onchange=()=>{const next=answerFor(row,select.value);if(next.split(' ').length!==expected.split(' ').length){expected=next;fields()}else{expected=next;msg.textContent=''}};
+  btn('檢查',tools,check);
   fields();
  });
 }
